@@ -12,10 +12,31 @@ You can specify your tile's size-specific content with a number of different til
 
 - **Special Tile templates**: Special adaptive templates for Contact, People, and Photos that provide unique animations and layouts. Used via *TileBindingContentContact*, *TileBindingContentPeople*, and *TileBindingContentPhotos*.
 
-## How to generate Tile notifications
+## Quickstart: Generating tile notifications
 
 First, add the namespace declaration for Tiles (and add a reference to NotificationsExtensions if you haven't yet)...
 
     using NotificationsExtensions.Tiles;
 
-Then, I recommend creating separate methods that generate each tile size's content, to make your code more readable.
+Then, create your binding content
+
+    TileBindingContentAdaptive bindingContent = new TileBindingContentAdaptive()
+    {
+        PeekImage = new TileImageSource("Assets\PeekImage.jpg"),
+
+        Children =
+        {
+            new TileText()
+            {
+                Text = "Notifications Extensions",
+                Style = TileTextStyle.Body
+            },
+
+            new TileText()
+            {
+                Text = "Generate notifications easily!",
+                Wrap = true,
+                Style = TileTextStyle.CaptionSubtle
+            }
+        }
+    };
