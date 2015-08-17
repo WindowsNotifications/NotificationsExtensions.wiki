@@ -4,6 +4,8 @@ Adaptive Tile templates in Windows 10 support groups and subgroups. A group sema
 
 The typical usage of groups is similar to the email scenario, where you have multiple emails that you can display on the tile, and you want more emails to be displayed if the device has a high enough density display.
 
+[!GroupsDesktop](https://raw.githubusercontent.com/anbare/NotificationsExtensions/master/Wiki/Tiles/GroupsAndSubgroups/GroupsDesktop.png)
+
 In that case, it is recommended to have a separate method that generates the tile group content, so it can be used to generate two or more groups. For example, the method below generates the group content of a single email message.
 
     private TileGroup GenerateEmailGroup(string from, string subject)
