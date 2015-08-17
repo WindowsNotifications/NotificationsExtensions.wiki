@@ -82,3 +82,26 @@ Alternatively, if you're on a server sending push notifications, you can get the
 The generated XML looks something like
 
     <?xml version="1.0" encoding="utf-8"?><tile><visual><binding template="TileMedium" branding="nameAndLogo" displayName="Custom name"><image src="Assets/PeekImage.jpg" placement="peek" /><text hint-style="body">Notifications Extensions</text><text hint-style="captionSubtle" hint-wrap="True">Generate notifications easily!</text></binding><binding template="TileWide" branding="nameAndLogo" displayName="Custom name"><image src="Assets/PeekImage.jpg" placement="peek" /><text hint-style="body">Notifications Extensions</text><text hint-style="captionSubtle" hint-wrap="True">Generate notifications easily!</text></binding><binding template="TileLarge" branding="nameAndLogo" displayName="Custom name"><image src="Assets/PeekImage.jpg" placement="peek" /><text hint-style="body">Notifications Extensions</text><text hint-style="captionSubtle" hint-wrap="True">Generate notifications easily!</text></binding></visual></tile>
+
+The generated XML looks something like
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <tile>
+        <visual>
+            <binding template="TileMedium" branding="nameAndLogo" displayName="Custom name">
+                <image src="Assets/PeekImage.jpg" placement="peek" />
+                <text hint-style="body">Notifications Extensions</text>
+                <text hint-style="captionSubtle" hint-wrap="True">Generate notifications easily!</text>
+            </binding>
+            <binding template="TileWide" branding="nameAndLogo" displayName="Custom name">
+                <image src="Assets/PeekImage.jpg" placement="peek" />
+                <text hint-style="body">Notifications Extensions</text>
+                <text hint-style="captionSubtle" hint-wrap="True">Generate notifications easily!</text>
+            </binding>
+            <binding template="TileLarge" branding="nameAndLogo" displayName="Custom name">
+                <image src="Assets/PeekImage.jpg" placement="peek" />
+                <text hint-style="body">Notifications Extensions</text>
+                <text hint-style="captionSubtle" hint-wrap="True">Generate notifications easily!</text>
+            </binding>
+        </visual>
+    </tile>
