@@ -39,7 +39,7 @@ Then, you create the actual binding content, adding the groups as children.
         Children =
         {
             GenerateEmailGroup("Jennifer Parker", "Photos from our trip"),
-            GenerateEmailGroup("Steve Bosniak", "Want to go out for dinner after Build tonight?")
+            GenerateEmailGroup("Steve Bosniak", "Build 2015 Dinner")
         }
     };
 
@@ -58,7 +58,7 @@ When the above binding content is specified in a TileMedium binding (which is co
                 <group>
                     <subgroup>
                         <text>Steve Bosniak</text>
-                        <text hint-style="captionSubtle">Want to go out for dinner after Build tonight?</text>
+                        <text hint-style="captionSubtle">Build 2015 Dinner</text>
                     </subgroup>
                 </group>
             </binding>
