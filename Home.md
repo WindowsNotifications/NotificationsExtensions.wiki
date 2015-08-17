@@ -16,40 +16,6 @@ NotificationsExtensions does the following...
 * Supports some verification to ensure that your payload is valid
 
 
-# How To: Tile Notifications
+## Getting Started
 
-Here's a quick example of generating a basic notification. First, you'll need to add the namespace delcaration for Tiles...
-
-    using NotificationsExtensions.Tiles;
-  
-Then create a new *TileContent* object...
-
-    TileContent content = new TileContent()
-    {
-       Visual = new TileVisual()
-       {
-          Branding = TileBranding.Name,
-          DisplayName = "My notification",
-          
-          TileMedium = new TileBinding()
-          {
-             Branding = TileBranding.Logo,
-             
-             Content = new TileBindingContentAdaptive()
-             {
-                Children =
-                {
-                    new TileText()
-                    {
-                        Text = "Hello world",
-                        Style = TileTextStyle.Body
-                    }
-                }
-            }
-          }
-       }
-    };
-    
-    TileNotification notification = new TileNotification(content.GetXml());
-    
-    // Use typical WinRT API's now
+Browse the links on the right side bar to learn how to use NotificationsExtensions for tiles, toasts, and badges.
