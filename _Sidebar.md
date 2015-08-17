@@ -1,5 +1,5 @@
 [[Overview|Overview]]
 
 [[Tile Notifications]]
-- [[Quickstart: Generating Tile notifications]]
+- [[Quickstart|Quickstart: Generating Tile notifications]]
 - [[Groups and Subgroups]]
