@@ -40,3 +40,41 @@ Then, create your binding content
             }
         }
     };
+
+*In most cases, you should generate binding content for each specific tile size*
+
+Then generate a *TileBinding* object, which will contain your previously created tile binding content...
+
+    TileBinding binding = new TileBinding()
+    {
+        Branding = TileBranding.NameAndLogo,
+
+        DisplayName = "Custom name",
+
+        Content = bindingContent
+    };
+
+*In most cases, you should generate bindings for each specific tile size*
+
+Now generate a *TileContent* object, which will host your *TileBinding* object. In this scenario, we're using the same binding for every tile size (except Small, which we've omitted). In the real world, you'll probably want to have separate tile bindings for each size. It's often a good idea to use the Iconic template for your Small tile.
+
+    TileContent content = new TileContent()
+    {
+        Visual = new TileVisual()
+        {
+            TileMedium = binding,
+            TileWide = binding,
+            TileLarge = binding
+        }
+    };
+
+Finally, you can retrieve the XML from the *TileContent* object and use it in a WinRT *TileNotification*!
+
+    XmlDocument doc = content.GetXml();
+
+    // Generate WinRT notification
+    new TileNotification(doc);
+
+Alternatively, if you're on a server sending push notifications, you can get the XML as a string to push down to the channel.
+
+    string xml = content.GetContent();
