@@ -1,1 +1,1 @@
-Welcome to the NotificationsExtensions wiki!
+Please use the links to the right to browse the Wiki.
