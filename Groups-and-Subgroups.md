@@ -1,0 +1,1 @@
+Adaptive Tile templates in Windows 10 support groups and subgroups. A group semantically means that all the content in the group needs to be displayed together (otherwise the content will be dropped), which allows you to display more content on higher resolution screens (like more emails). Subgroups allow you to achieve vertical columns inside the tile.
