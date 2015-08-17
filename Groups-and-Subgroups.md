@@ -39,6 +39,7 @@ Then, you create the actual binding content, adding the groups as children.
         Children =
         {
             GenerateEmailGroup("Jennifer Parker", "Photos from our trip"),
+            new TileText(), // For spacing
             GenerateEmailGroup("Steve Bosniak", "Build 2015 Dinner")
         }
     };
@@ -55,6 +56,7 @@ When the above binding content is specified in a TileMedium binding (which is co
                         <text hint-style="captionSubtle">Photos from our trip</text>
                     </subgroup>
                 </group>
+                <text />
                 <group>
                     <subgroup>
                         <text>Steve Bosniak</text>
