@@ -23,7 +23,7 @@ First, add the namespace declaration for Tiles (and add a reference to Notificat
 
     using NotificationsExtensions.Tiles;
 
-Then, create your binding content
+Then, create your binding content for specific tile size
 
     TileBindingContentAdaptive bindingContent = new TileBindingContentAdaptive()
     {
