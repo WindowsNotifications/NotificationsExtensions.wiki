@@ -12,6 +12,12 @@ You can specify your tile's size-specific content with a number of different til
 
 ## Quickstart: Generating tile notifications
 
+The recommended pattern is as follows
+1. Create tile binding content for each specific size
+2. Create a *TileContent* object, containing each size binding
+3. Get the XML from the *TileContent* object
+4. If local app, pass the XML to *TileNotification* and send the notification. If server, push the XML to the push channel.
+
 First, add the namespace declaration for Tiles (and add a reference to NotificationsExtensions if you haven't yet)...
 
     using NotificationsExtensions.Tiles;
