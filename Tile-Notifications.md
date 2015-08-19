@@ -13,6 +13,7 @@ You can specify your tile's size-specific content with a number of different til
 ## Quickstart: Generating tile notifications
 
 The recommended pattern is as follows
+
 1. Create tile binding content for each specific size
 2. Create a *TileContent* object, containing each size binding
 3. Get the XML from the *TileContent* object
