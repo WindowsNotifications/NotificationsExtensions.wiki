@@ -16,6 +16,12 @@ NotificationsExtensions does the following...
 * Supports some verification to ensure that your payload is valid
 
 
+## Installing NotificationsExtensions
+
+The easiest way to install NotificationsExtensions is through NuGet. The package is called ("NotificationsExtensions.Win10")[https://www.nuget.org/packages/NotificationsExtensions.Win10/].
+
+Alternatively, you can clone this repo and add a reference to the NotificationsExtensions.Win10.WinRT or NotificationsExtensions.Win10.Portable project depending on your project's type.
+
 ## Getting Started
 
 Browse the links on the right side bar to learn how to use NotificationsExtensions for tiles, toasts, and badges.
