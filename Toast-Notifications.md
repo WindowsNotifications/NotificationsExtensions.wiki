@@ -71,3 +71,19 @@ Alternatively, if you're on a server sending push notifications, you can get the
     string xml = content.GetContent();
 
 The generated XML looks something like...
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <toast launch="lei">
+        <visual>
+            <binding template="ToastGeneric">
+                <text>New message from Lei</text>
+                <text>NotificationsExtensions is great!</text>
+                <image src="http://messageme.com/lei/profile.jpg" placement="appLogoOverride" hint-crop="Circle" />
+            </binding>
+        </visual>
+        <audio src="ms-winsoundevent:Notification.IM" />
+        <actions>
+            <input id="tbReply" type="text" placeHolderContent="Type a response" />
+            <action content="reply" arguments="reply" activationType="Background" imageUri="Assets/QuickReply.png"     hint-inputId="tbReply" />
+        </actions>
+    </toast>
