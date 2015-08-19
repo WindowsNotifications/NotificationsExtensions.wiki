@@ -10,6 +10,8 @@ Then, generate your toast content
 
     ToastContent content = new ToastContent()
     {
+        Launch = "lei",
+
         Visual = new ToastVisual()
         {
             TitleText = new ToastText()
@@ -53,7 +55,5 @@ Then, generate your toast content
         Audio = new ToastAudio()
         {
             Src = new Uri("ms-winsoundevent:Notification.IM")
-        },
-
-        Launch = "lei"
+        }
     };
