@@ -18,7 +18,7 @@ NotificationsExtensions does the following...
 
 ## Installing NotificationsExtensions
 
-The easiest way to install NotificationsExtensions is through NuGet. The package is called ["NotificationsExtensions.Win10"](https://www.nuget.org/packages/NotificationsExtensions.Win10/), and NuGet will automatically select the correct version for you (WinRT or Portable) depending on what project you're adding the package to.
+The easiest way to install NotificationsExtensions is through NuGet. The package is called ["NotificationsExtensions.Win10"](https://www.nuget.org/packages/NotificationsExtensions.Win10/), and NuGet will automatically select the correct version for you (WinRT or Portable) depending on your project.
 
 Alternatively, you can clone this repo and add a reference to the NotificationsExtensions.Win10.WinRT or NotificationsExtensions.Win10.Portable project depending on your project's type.
 
