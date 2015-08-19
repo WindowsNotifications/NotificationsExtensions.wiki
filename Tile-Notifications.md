@@ -20,7 +20,10 @@ Then, create your binding content
 
     TileBindingContentAdaptive bindingContent = new TileBindingContentAdaptive()
     {
-        PeekImage = new TileImageSource("Assets/PeekImage.jpg"),
+        PeekImage = new TilePeekImage()
+        {
+            Source = new TileImageSource("Assets/PeekImage.jpg")
+        },
 
         Children =
         {
