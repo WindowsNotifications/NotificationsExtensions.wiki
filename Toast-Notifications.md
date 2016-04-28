@@ -64,7 +64,7 @@ Finally, you can retrieve the XML from the *ToastContent* object and use it in a
     XmlDocument doc = content.GetXml();
 
     // Generate WinRT notification
-    new ToastNotification(doc);
+    var toast = new ToastNotification(doc);
 
     // Display toast
     ToastNotificationManager.CreateToastNotifier().Show(toast);
