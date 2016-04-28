@@ -66,6 +66,9 @@ Finally, you can retrieve the XML from the *ToastContent* object and use it in a
     // Generate WinRT notification
     new ToastNotification(doc);
 
+    // Display toast
+    ToastNotificationManager.CreateToastNotifier().Show(toast);
+
 Alternatively, if you're on a server sending push notifications, you can get the XML as a string to push down to the channel.
 
     string xml = content.GetContent();
