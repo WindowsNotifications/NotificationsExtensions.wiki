@@ -12,25 +12,26 @@ Then, generate your toast content
     {
         Launch = "lei",
 
-        Visual = new ToastVisual()
+        Visual = new ToastVisual
         {
-            TitleText = new ToastText()
+            BindingGeneric = new ToastBindingGeneric()
             {
-                Text = "New message from Lei"
-            },
-
-            BodyTextLine1 = new ToastText()
-            {
-                Text = "NotificationsExtensions is great!"
-            },
-
-            AppLogoOverride = new ToastAppLogo()
-            {
-                Crop = ToastImageCrop.Circle,
-                Source = new ToastImageSource("http://messageme.com/lei/profile.jpg")
+                AppLogoOverride = new ToastGenericAppLogo
+                {
+                    HintCrop = ToastGenericAppLogoCrop.Circle,
+                    Source = "http://messageme.com/lei/profile.jpg"
+                },
+                Children =
+                {
+                    new AdaptiveText {Text = "New message from Lei" },
+                    new AdaptiveText {Text = "NotificationsExtensions is great!" }
+                },
+                Attribution = new ToastGenericAttributionText
+                {
+                    Text = "Alert"
+                },
             }
-        },
-                
+        },                
         Actions = new ToastActionsCustom()
         {
             Inputs =
@@ -79,9 +80,10 @@ The generated XML looks something like...
     <toast launch="lei">
         <visual>
             <binding template="ToastGeneric">
+                <image src="http://messageme.com/lei/profile.jpg" placement="appLogoOverride" hint-crop="Circle" />
                 <text>New message from Lei</text>
                 <text>NotificationsExtensions is great!</text>
-                <image src="http://messageme.com/lei/profile.jpg" placement="appLogoOverride" hint-crop="Circle" />
+                <text placement="attribution">Alert</text>
             </binding>
         </visual>
         <audio src="ms-winsoundevent:Notification.IM" />
